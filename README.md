@@ -2,7 +2,7 @@
 
 A professional, immersive IT portfolio website for **Abdul Haseeb** — Web Developer (HTML · CSS · JavaScript), built as part of the *Professional IT Portfolio Development & Web Deployment* additional learning activity (Parallel and Distributed Computing, Department of Software Engineering, University of Sindh, Jamshoro).
 
-🔗 **Live website:** https://hassebportfolio.vercel.app/
+🔗 **Live website:** https://hassebportfolio-haseeb-6cda.vercel.app/
 
 ## 🚀 How to Run
 
@@ -65,11 +65,11 @@ The repository is deployed on **Vercel** — the live production website is publ
 ## 📄 Submission Links
 
 - **GitHub repository:** https://github.com/hqseeb/hassebportfolio
-- **Live website:** https://hassebportfolio.vercel.app/
+- **Live website:** https://hassebportfolio-haseeb-6cda.vercel.app/
 
 ## 👤 Author
 
 **Abdul Haseeb**
 Software Engineering Student · University of Sindh, Jamshoro
 - GitHub: [hqseeb](https://github.com/hqseeb)
-- Email: hqseeb@gmail.com
+- Email: hahaseeb74@gmail.com
